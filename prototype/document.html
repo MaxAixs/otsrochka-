@@ -14,7 +14,7 @@
 <style>
 :root{
   --bg:#EAE6D6; --card:#DED9C4; --card-border:#C3BCA2;
-  --ink:#191914; --muted:#6F6E5E;
+  --ink:#191914; --muted:#6F6E5E; --label:#545548;
   --ribbon-bg:#6A4E1E; --ribbon-fg:#FFFFFF;
   --accent:#F5820B; --nav:#FFFFFF; --nav-active:#EFEFEC;
 }
@@ -43,7 +43,7 @@ body{font-family:-apple-system,system-ui,"Segoe UI",Roboto,sans-serif;background
   background:rgba(0,0,0,.55);color:#fff;font-size:15px;display:flex;align-items:center;justify-content:center}
 .fields{display:flex;flex-direction:column;gap:22px;justify-content:flex-start;padding-top:16px;font-size:16px}
 .fields>div{display:flex;flex-direction:column;gap:8px}
-.fields .label{color:#545548;font-weight:400;font-size:15px;line-height:1.2}
+.fields .label{color:var(--label);font-weight:400;font-size:15px;line-height:1.2}
 .fields .value{color:#000;font-weight:600;font-size:17px;line-height:1.05}
 /* Live ticker ribbon: continuous scroll to the left */
 .ticker{background:var(--ribbon-bg);color:var(--ribbon-fg);overflow:hidden;white-space:nowrap;font-size:8px;
@@ -53,7 +53,7 @@ body{font-family:-apple-system,system-ui,"Segoe UI",Roboto,sans-serif;background
 @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 /* Name block */
 .person{padding:18px 18px 20px;margin-top:auto}
-.person .status{font-size:15px;color:var(--muted);margin:0 0 10px}
+.person .status{font-size:15px;font-weight:400;line-height:1.2;color:var(--label);margin:0 0 10px}
 .person-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0}
 .person-name{font-size:24px;line-height:1.25;font-weight:500;margin:0;text-align:left}
 .plus{flex:none;width:40px;height:40px;border-radius:50%;background:var(--accent);border:none;
