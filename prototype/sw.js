@@ -1,5 +1,5 @@
 /* Otsrochka+ PWA service worker: offline-first app shell. */
-const CACHE = "otsrochka-v57";
+const CACHE = "otsrochka-v58";
 const ASSETS = [
   "./",
   "./index.html",
