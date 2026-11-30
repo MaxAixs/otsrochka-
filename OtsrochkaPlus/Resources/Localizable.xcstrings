@@ -2,7 +2,7 @@
   "sourceLanguage" : "en",
   "strings" : {
     "document.birthDate" : {
-      "comment" : "Birth date row on document, e.g. Дата народження: 14 травня 1990",
+      "comment" : "Birth date row on document, e.g. Дата народження: 14.05.1990",
       "localizations" : {
         "uk" : {
           "stringUnit" : {
@@ -12,8 +12,19 @@
         }
       }
     },
+    "document.defermentMobilizationEnd" : {
+      "comment" : "Deferment reason with date, e.g. завершення мобілізації (31.12.2026)",
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "завершення мобілізації (%@)"
+          }
+        }
+      }
+    },
     "document.defermentUntil" : {
-      "comment" : "Deferment date row on document, e.g. Відстрочка до: 31 грудня 2026",
+      "comment" : "Deferment row on document, e.g. Відстрочка до: завершення мобілізації (31.12.2026)",
       "localizations" : {
         "uk" : {
           "stringUnit" : {

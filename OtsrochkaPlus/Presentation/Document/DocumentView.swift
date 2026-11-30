@@ -13,15 +13,14 @@ struct DocumentView: View {
         Text(
           String(
             format: String(localized: "document.birthDate", bundle: .main),
-            person.dateOfBirth.formatted(date: .long, time: .omitted)
+            person.dateOfBirth.documentFormatted
           )
         )
         .font(.subheadline)
         Text(
           String(
             format: String(localized: "document.defermentUntil", bundle: .main),
-            person.defermentUntil?.formatted(date: .long, time: .omitted)
-              ?? String(localized: "document.noDeferment", bundle: .main)
+            defermentValue(for: person)
           )
         )
         .font(.subheadline)
@@ -39,5 +38,16 @@ struct DocumentView: View {
     }
     .padding()
     .navigationTitle(String(localized: "document.title", bundle: .main))
+  }
+
+  /// Deferment value shown on the card, e.g. "завершення мобілізації (28.01.2027)".
+  private func defermentValue(for person: Person) -> String {
+    guard let defermentUntil = person.defermentUntil else {
+      return String(localized: "document.noDeferment", bundle: .main)
+    }
+    return String(
+      format: String(localized: "document.defermentMobilizationEnd", bundle: .main),
+      defermentUntil.documentFormatted
+    )
   }
 }

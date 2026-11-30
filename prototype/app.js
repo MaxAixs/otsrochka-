@@ -68,6 +68,12 @@
     return parsed.toLocaleDateString("uk-UA", { day: "2-digit", month: "2-digit", year: "numeric" });
   }
 
+  /// Deferment value shown on the document, e.g. "завершення мобілізації (28.01.2027)".
+  function defermentTextUA(isoDate) {
+    const date = formatDateUA(isoDate);
+    return date === "—" ? date : `завершення мобілізації (${date})`;
+  }
+
   function formatTimeUA(date) {
     return date.toLocaleTimeString("uk-UA", { hour: "2-digit", minute: "2-digit" });
   }
@@ -79,5 +85,5 @@
     )} • `;
   }
 
-  global.Otsrochka = { savePerson, loadPerson, clearPerson, fullName, displayNameLines, registerServiceWorker, paintRibbon, formatDateUA, formatTimeUA, tickerText };
+  global.Otsrochka = { savePerson, loadPerson, clearPerson, fullName, displayNameLines, registerServiceWorker, paintRibbon, formatDateUA, defermentTextUA, formatTimeUA, tickerText };
 })(window);
